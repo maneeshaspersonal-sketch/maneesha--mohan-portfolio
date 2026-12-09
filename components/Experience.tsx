@@ -11,7 +11,7 @@ export default function Experience() {
             <h3 className="text-lg font-semibold">{e.role} · {e.company}</h3>
             <p className="text-sm text-mute dark:text-slate-400">{e.period} · {e.place}</p>
             {e.points.length > 0 && (
-              <ul className="mt-3 list-disc space-y-1.5 pl-5">{e.points.map((p) => <li key={p}>{p}</li>)}</ul>
+               <ul className="mt-3 list-disc space-y-1.5 pl-5">{e.points.map((p) => <li key={p}>{p}</li>)}</ul>
             )}
           </li>
         ))}
