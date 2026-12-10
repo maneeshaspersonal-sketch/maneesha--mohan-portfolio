@@ -11,7 +11,7 @@ export const profile = {
   availability: "Available immediately · UAE spouse visa (resident in Abu Dhabi)",
   email: "maneeshaspersonal@gmail.com",
   phone: "+971 54 761 7470",
-  linkedin: "https://www.linkedin.com/in/maneeshamohan-5166121b8",
+  linkedin: "https://www.linkedin.com/in/maneesha-mohan-5166121b8",
   resumeUrl: "/Maneesha_Mohan.pdf" // place your resume PDF in /public with this name
 };
 
