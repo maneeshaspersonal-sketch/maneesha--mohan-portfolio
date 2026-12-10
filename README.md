@@ -16,6 +16,7 @@ npm run dev
 Open http://localhost:3000. Production build: `npm run build && npm start`.
 
 ## Customize
+- Intro animation text: edit `LINES` in `components/IntroAvatar.tsx`; photo: replace `public/maneesha.webp`.
 - Edit `data/portfolio.ts`: profile, projects, experience, skills, education, links.
 - Replace `public/Maneesha_Mohan.pdf` with an updated resume (keep the filename or update `resumeUrl`).
 - Colors and fonts: `tailwind.config.ts`. Global styles: `app/globals.css`.
