@@ -5,6 +5,7 @@ Suggested repository name: `maneesha-mohan-portfolio`
 ## Overview
 A single-page portfolio for an Angular / full-stack developer (Angular, TypeScript, Java Spring Boot). The hero leads with a version track of the Angular releases (13 to 20) shipped across real projects, followed by featured projects, experience, grouped skills, education and contact details. Light and dark themes are supported. All content comes from the resume and LinkedIn profile; no metrics were invented.
 
+
 ## Tech stack 
 Next.js 14 (App Router), React 18, TypeScript, Tailwind CSS 3. No API keys or environment variables.
 
