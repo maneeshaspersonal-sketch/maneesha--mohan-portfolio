@@ -3,8 +3,8 @@
 
 export const profile = {
   name: "Maneesha Mohan",
-  title: "Angular Developer · Full-Stack (Spring Boot)",
-  tagline: "Angular engineer with 5+ years building enterprise web apps, from Angular 13 through 20.",
+  title: "Full-Stack (Angular,Spring Boot)",
+  tagline: "Softwareengineer with 5+ years building enterprise web apps, from Angular 13 - 20.",
   summary:
     "I build responsive, maintainable Angular frontends for insurance, government, AI and e-commerce products, and I work across the stack with Java Spring Boot. At TCS I served as Assistant Lead, mentoring 6 junior developers.",
   location: "Abu Dhabi, UAE",
@@ -17,10 +17,10 @@ export const profile = {
 
 // Real Angular versions used per project; drives the version track in the hero.
 export const angularTrack = [
-  { version: "13", note: "Invoicing UI, B2B e-commerce" },
+  { version: "13", note: "Apollo Manufacturing UI" },
   { version: "14", note: "Visa processing UI" },
   { version: "16", note: "GenAI extraction UI" },
-  { version: "17", note: "Provider portal; CCMS start" },
+  { version: "17", note: "CCMS" },
   { version: "20", note: "CCMS upgrade (17 → 20)" }
 ];
 
@@ -96,28 +96,22 @@ export const experience = [
       "Built reusable components to speed up development across modules.",
       "Troubleshot REST API issues and supported iterative Agile releases on fast timelines."
     ]
-  },
-  {
-    role: "Web Developer",
-    company: "StudyBored",
-    place: "Ernakulam, India",
-    period: "Sep 2020 – Apr 2021",
-    points: []
   }
+
 ];
 
 export const skills = [
   { group: "Frontend", items: ["Angular", "TypeScript", "JavaScript", "RxJS", "NgRx", "HTML5", "CSS3", "Angular Material", "Kendo UI", "Bootstrap"] },
   { group: "Backend", items: ["Java", "Spring Boot", "RESTful APIs", "Microservices"] },
   { group: "Databases", items: ["PostgreSQL", "MySQL"] },
-  { group: "Cloud", items: ["AWS", "Azure"] },
+  { group: "Cloud", items: ["AWS", "Azure", "Jenkins"] },
   { group: "Testing", items: ["Jasmine", "Karma", "Jest"] },
   { group: "Workflow", items: ["CI/CD", "Git", "JIRA", "Agile/Scrum", "Performance optimization"] }
 ];
 
 export const education = {
   degree: "B.Tech, Computer Science and Engineering",
-  school: "Mahaguru Institute of Technology (APJ Abdul Kalam Technological University)",
+  school: "APJ Abdul Kalam Technological University, Kerala, India",
   period: "2015 – 2019"
 };
 
