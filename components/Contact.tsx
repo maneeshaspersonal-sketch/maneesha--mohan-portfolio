@@ -19,7 +19,7 @@ export default function Contact() {
     style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}
   >
     <FaLinkedin size={18} color="#0A66C2" />
-    LinkedIn
+    Maneesha Mohan
   </a>
 </li>
         </ul>
