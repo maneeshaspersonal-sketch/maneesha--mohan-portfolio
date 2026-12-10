@@ -13,6 +13,7 @@ export default function Projects() {
             <ul className="mt-3 list-disc space-y-1 pl-5 text-sm">
               {p.contribution.map((c) => <li key={c}>{c}</li>)}
             </ul>
+            
             <p className="mt-3 text-sm"><span className="font-medium">Outcome:</span> {p.outcome}</p>
             <ul className="mt-4 flex flex-wrap gap-2">
               {p.stack.map((s) => <li key={s} className="rounded bg-slate-200/70 px-2 py-0.5 font-mono text-xs dark:bg-slate-800">{s}</li>)}
