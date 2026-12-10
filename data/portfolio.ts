@@ -4,7 +4,7 @@
 export const profile = {
   name: "Maneesha Mohan",
   title: "Full-Stack (Angular,Spring Boot)",
-  tagline: "Softwareengineer with 5+ years building enterprise web apps, from Angular 13 - 20.",
+  tagline: "Software engineer with 5+ years building enterprise web apps, from Angular 13 - 20.",
   summary:
     "I build responsive, maintainable Angular frontends for insurance, government, AI and e-commerce products, and I work across the stack with Java Spring Boot. At TCS I served as Assistant Lead, mentoring 6 junior developers.",
   location: "Abu Dhabi, UAE",
